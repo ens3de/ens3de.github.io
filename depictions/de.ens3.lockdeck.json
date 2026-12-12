@@ -13,7 +13,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.1.0"
+          "text": "1.1.1"
         }
       ]
     },
@@ -23,7 +23,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 为「设置 → LockDeck」增加专属 2x / 3x 设置图标（`icon@2x.png`、`icon@3x.png`）。\n- 在设置列表「外观与交互」新增「菜单展开手势」切换：支持默认的「按住滑动，松手自动收起」与「点按展开，点空白收起（同时兼容长按滑动）」。\n- 在添加菜单新增「Apple 快捷指令 (Shortcuts)」入口，输入指令名称即可自动生成 `shortcuts://run-shortcut?name=...` 并预填图标与样式；同时补充微信、快捷指令、系统设置、高德、百度地图、淘宝、美团、京东常用深度链接预设。\n- 在快捷项编辑页颜色栏新增「色号」自定义按钮，支持输入任意 6 位十六进制 `#RRGGBB` 品牌强调色并实时预览。"
+          "markdown": "- 将「设置 → LockDeck」图标（`icon@2x.png`、`icon@3x.png`）调整为标准 iOS 圆角矩形（透明圆角抗锯齿裁切）。"
         }
       ]
     }
