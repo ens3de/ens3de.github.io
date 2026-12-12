@@ -3,11 +3,11 @@ Label: ens3 repo
 Suite: stable
 Version: 1.0
 Codename: ios
-Date: Sun, 25 Oct 2026 03:04:07 +0000
+Date: Sat, 12 Dec 2026 07:25:20 +0000
 Architectures: iphoneos-arm64
 Components: main
 Description: ens3 rootless package repository
 MD5Sum:
- dea1e765620f7df72e89edbdcd0f3faa 6659 Packages
+ 2019ccb892931a588cea6cbf66dd0c6c 7443 Packages
 SHA256:
- aa2db3372b3ec782ff5d2f8ca22b8b02d060983f4e82e3d63cc5e62ad237061c 6659 Packages
+ 3235dd23abeb0031433c9524ea125eb76f3ad9876702412b3e8245fddb0cb259 7443 Packages
