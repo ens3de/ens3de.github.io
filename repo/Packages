@@ -54,18 +54,18 @@ Name: ControlForge
 SileoDepiction: https://ens3de.github.io/depictions/de.ens3.controlforge.json
 
 Package: de.ens3.lockdeck
-Version: 1.1.0
+Version: 1.1.1
 Architecture: iphoneos-arm64
 Maintainer: ens3dev <techyangcy@gmail.com>
 Installed-Size: 568
 Depends: firmware (>= 17.0), mobilesubstrate, preferenceloader
 Conflicts: com.ens3dev.lockdeck
 Replaces: com.ens3dev.lockdeck
-Filename: de.ens3.lockdeck_1.1.0_iphoneos-arm64.deb
-Size: 105486
-MD5sum: b4da8273c2d68d86cc54e759df709720
-SHA1: 4e42a256e980c7baf6d5236a7ec938887745cdec
-SHA256: ef9ae933dccae4f09ac555aae723cb12a854880a86e5e4c7de4bfd74630b7369
+Filename: de.ens3.lockdeck_1.1.1_iphoneos-arm64.deb
+Size: 105250
+MD5sum: 48982eb93dcf87c8eb35af6dc887b1a9
+SHA1: 3369fedb80fc114cb44da9db0465649586b3591e
+SHA256: 5b1da884f34cbcb32cac2caee3ba6bdddef8a2158e48546a657efb0979d693d5
 Section: Tweaks
 Description: Standalone iOS 17 Lock Screen Quick Actions & URL Scheme deck with 7 customizable label styles, full SF Symbols search, and in-place editing.
 Author: ens3dev <techyangcy@gmail.com>
