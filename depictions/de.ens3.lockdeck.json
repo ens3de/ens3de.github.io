@@ -1,0 +1,31 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "概览",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "de.ens3.lockdeck"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.0.0"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 独立接管锁屏左右快捷按钮（`CSQuickActionsView`），未配置的一侧保留系统原生手电筒/相机，支持自动解锁并直达应用、URL Scheme 与 App Quick Actions（`qa://`）。\n- 支持按住展开、滑动切换高亮与松手自动折叠（带触感反馈）。\n- 内置 7 种锁屏文字标签样式（分离毛玻璃胶囊、一体化长胶囊、iOS 原生悬浮菜单、极简无框悬浮字、圆钮内字+品牌角标、底部横向 Dock、仅图标），支持满铺无描边 `UIMenu` 高亮与隐藏相邻分割线。\n- 集成「设置 → LockDeck」实时配置面板（无需 Respring 即时生效）：支持微信绿/支付宝蓝等品牌强调色、原地重新编辑、拖拽排序、左滑删除、1 级直达 App Quick Actions / URL Schemes 浏览器以及全部 5,000+ iOS 17 SF Symbols 搜索。\n- 规范化包 ID 为 `de.ens3.lockdeck`，并声明对早期内部测试包 `com.ens3dev.lockdeck` 的替换迁移（`Conflicts` / `Replaces`）。"
+        }
+      ]
+    }
+  ]
+}
