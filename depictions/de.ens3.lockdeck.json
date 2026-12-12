@@ -13,7 +13,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.0.0"
+          "text": "1.1.0"
         }
       ]
     },
@@ -23,7 +23,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 独立接管锁屏左右快捷按钮（`CSQuickActionsView`），未配置的一侧保留系统原生手电筒/相机，支持自动解锁并直达应用、URL Scheme 与 App Quick Actions（`qa://`）。\n- 支持按住展开、滑动切换高亮与松手自动折叠（带触感反馈）。\n- 内置 7 种锁屏文字标签样式（分离毛玻璃胶囊、一体化长胶囊、iOS 原生悬浮菜单、极简无框悬浮字、圆钮内字+品牌角标、底部横向 Dock、仅图标），支持满铺无描边 `UIMenu` 高亮与隐藏相邻分割线。\n- 集成「设置 → LockDeck」实时配置面板（无需 Respring 即时生效）：支持微信绿/支付宝蓝等品牌强调色、原地重新编辑、拖拽排序、左滑删除、1 级直达 App Quick Actions / URL Schemes 浏览器以及全部 5,000+ iOS 17 SF Symbols 搜索。\n- 规范化包 ID 为 `de.ens3.lockdeck`，并声明对早期内部测试包 `com.ens3dev.lockdeck` 的替换迁移（`Conflicts` / `Replaces`）。"
+          "markdown": "- 为「设置 → LockDeck」增加专属 2x / 3x 设置图标（`icon@2x.png`、`icon@3x.png`）。\n- 在设置列表「外观与交互」新增「菜单展开手势」切换：支持默认的「按住滑动，松手自动收起」与「点按展开，点空白收起（同时兼容长按滑动）」。\n- 在添加菜单新增「Apple 快捷指令 (Shortcuts)」入口，输入指令名称即可自动生成 `shortcuts://run-shortcut?name=...` 并预填图标与样式；同时补充微信、快捷指令、系统设置、高德、百度地图、淘宝、美团、京东常用深度链接预设。\n- 在快捷项编辑页颜色栏新增「色号」自定义按钮，支持输入任意 6 位十六进制 `#RRGGBB` 品牌强调色并实时预览。"
         }
       ]
     }
